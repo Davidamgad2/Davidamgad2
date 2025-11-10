@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm David</h1>
 <h3 align="center">A passionate self-disciplined Back-end Engineer</h3>
 
-- 💬 Ask me about **Backend, python, javascript, typescript**
+- 💬 Ask me about **Backend, python, javascript, typescript, Golang, Rust, Ruby**
 
 - 📫 How to reach me **david.amgad2@icloud.com**
 
