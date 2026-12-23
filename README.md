@@ -6,6 +6,19 @@ At **Seqoon**, I lead the backend team building AI agents for customer support. 
 
 I build APIs in **Python** and **Go** and use **Kafka** and **RabbitMQ** to move work between services.
 
+## Skills
+
+| Area | Technologies |
+| --- | --- |
+| <img src="./assets/skills/languages.svg" width="26" height="26" align="center" alt="">  **Languages** | `Python` `Go` `TypeScript` `JavaScript` `Rust` `Ruby` `C++` `Bash` `MATLAB` |
+| <img src="./assets/skills/backend.svg" width="26" height="26" align="center" alt="">  **Backend** | `FastAPI` `Django` `Flask` `Node.js` `NestJS` `Express` `Rails` `Gin` |
+| <img src="./assets/skills/apis.svg" width="26" height="26" align="center" alt="">  **APIs & messaging** | `REST` `GraphQL` `gRPC` `WebSockets` `Kafka` `RabbitMQ` |
+| <img src="./assets/skills/data.svg" width="26" height="26" align="center" alt="">  **Data & search** | `PostgreSQL` `MySQL` `SQLite` `MongoDB` `Cassandra` `Redis` `Elasticsearch` |
+| <img src="./assets/skills/ai.svg" width="26" height="26" align="center" alt="">  **AI & agents** | `FastMCP` `LangGraph` `LangChain` `Ollama` `ChromaDB` `RAG` |
+| <img src="./assets/skills/infra.svg" width="26" height="26" align="center" alt="">  **Infrastructure** | `AWS` `Azure` `Firebase` `Docker` `NGINX` `Linux` `Vagrant` |
+| <img src="./assets/skills/ui.svg" width="26" height="26" align="center" alt="">  **Web & desktop** | `React` `HTML5` `CSS3` `Qt` `PyQt5` `Tauri` |
+| <img src="./assets/skills/tools.svg" width="26" height="26" align="center" alt="">  **Tooling & testing** | `Git` `GitHub Actions` `Postman` `pytest` `Jest` `Grafana` `Prometheus` |
+
 ## Open source
 
 **[Redline](https://github.com/Pythondeveloper6/redline)** · Python performance tools<br>
